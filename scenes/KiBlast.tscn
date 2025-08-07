@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3x4i5j6k7l8m9n0"]
+
+[ext_resource type="Script" path="res://scripts/KiBlast.gd" id="1_kiblast"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 10.0
+
+[node name="KiBlast" type="Area2D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_kiblast")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1")
+
+[node name="LifetimeTimer" type="Timer" parent="."]
+wait_time = 3.0
+one_shot = true
+autostart = true

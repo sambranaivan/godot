@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://d4x5i6j7k8l9m0n1"]
+
+[ext_resource type="Script" path="res://scripts/Kamehameha.gd" id="1_kamehameha"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(200, 80)
+
+[node name="Kamehameha" type="Area2D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_kamehameha")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="LifetimeTimer" type="Timer" parent="."]
+wait_time = 4.0
+one_shot = true
+autostart = true
+
+[node name="DamageTimer" type="Timer" parent="."]
+wait_time = 0.2
+autostart = true

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://g7x8i9j0k1l2m3n4"]
+
+[ext_resource type="PackedScene" uid="uid://f6x7i8j9k0l1m2n3" path="res://scenes/FightStage.tscn" id="1_fightstage"]
+[ext_resource type="PackedScene" uid="uid://e5x6i7j8k9l0m1n2" path="res://scenes/FightUI.tscn" id="2_fightui"]
+
+[node name="MainGame" type="Node"]
+
+[node name="GameManager" parent="." instance=ExtResource("1_fightstage")]
+
+[node name="FightUI" parent="." instance=ExtResource("2_fightui")]

@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://k1x2i3j4k5l6m7n8"]
+
+[ext_resource type="Script" path="res://scripts/KamehamehaExplosion.gd" id="1_kamehameha_explosion"]
+
+[node name="KamehamehaExplosion" type="Node2D"]
+script = ExtResource("1_kamehameha_explosion")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 1.0
+one_shot = true
+autostart = true

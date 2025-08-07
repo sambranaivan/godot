@@ -1,0 +1,149 @@
+[gd_scene load_steps=2 format=3 uid="uid://e5x6i7j8k9l0m1n2"]
+
+[ext_resource type="Script" path="res://scripts/FightUI.gd" id="1_fightui"]
+
+[node name="FightUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_fightui")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 120.0
+
+[node name="Player1Panel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Player1Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/Player1Panel/VBoxContainer"]
+layout_mode = 2
+text = "PLAYER 1"
+horizontal_alignment = 1
+
+[node name="HealthBar" type="ProgressBar" parent="HBoxContainer/Player1Panel/VBoxContainer"]
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="KiBar" type="ProgressBar" parent="HBoxContainer/Player1Panel/VBoxContainer"]
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="Portrait" type="TextureRect" parent="HBoxContainer/Player1Panel"]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -100.0
+expand_mode = 1
+
+[node name="CenterPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Player2Panel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Player2Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/Player2Panel/VBoxContainer"]
+layout_mode = 2
+text = "PLAYER 2"
+horizontal_alignment = 1
+
+[node name="HealthBar" type="ProgressBar" parent="HBoxContainer/Player2Panel/VBoxContainer"]
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="KiBar" type="ProgressBar" parent="HBoxContainer/Player2Panel/VBoxContainer"]
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="Portrait" type="TextureRect" parent="HBoxContainer/Player2Panel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 100.0
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -50.0
+offset_right = 100.0
+offset_bottom = 50.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="TimerLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "01:30"
+horizontal_alignment = 1
+
+[node name="RoundLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "ROUND 1"
+horizontal_alignment = 1
+
+[node name="FightMessage" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "GET READY!"
+horizontal_alignment = 1
+
+[node name="ComboDisplay" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -200.0
+text = ""
+horizontal_alignment = 1
+
+[node name="SpecialMoveDisplay" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_right = 200.0
+offset_top = -200.0
+text = ""
+horizontal_alignment = 1
